@@ -1,27 +1,18 @@
 # Load Last Checkpoint Preview
 
-See your last save on the Flatlined screen.
+Display a preview of your last save on the Flatlined screen like the game does on the main menu.
 
 ![The Flatlined screen with the save preview next to Load Last Checkpoint](screenshots/after.png)
 
-Hover **Load Last Checkpoint** after V dies and the game shows the save it is about to load: its screenshot, tracked quest, save name, date and play time.
-
 The main menu already does this for **Continue**. The Flatlined screen loads the same save, but shows nothing. This mod puts the game's own preview there.
+
+![The main menu preview for Continue](screenshots/main-menu-continue.png)
 
 ## Comparison
 
 Left without the mod, right with it.
 
 ![The Flatlined menu without and with the save preview](screenshots/compare.png)
-
-## Features
-
-- **Save preview on the Flatlined screen:** hover **Load Last Checkpoint** to see the screenshot, tracked quest, save name, date and play time of the save it loads.
-- **The game's own preview:** the same panel the main menu shows for **Continue**, in the same place next to the menu, in your game language.
-
-  ![The main menu preview for Continue](screenshots/main-menu-continue.png)
-
-- No game files are changed and nothing is written to your save.
 
 ## Requirements
 
