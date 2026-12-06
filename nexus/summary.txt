@@ -1,3 +1,3 @@
-Title: Death Save Preview - See Your Last Save on the Flatlined Screen
+Title: Load Last Checkpoint Preview - See Your Last Save on the Flatlined Screen
 
 Summary: Hover Load Last Checkpoint after V dies and the game shows the save it is about to load: screenshot, tracked quest, save name, date and play time. The same preview the main menu shows for Continue.
