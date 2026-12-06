@@ -2,6 +2,8 @@
 
 Display a preview of your last save on the Flatlined screen like the game does on the main menu.
 
+[Nexus Mods page](https://www.nexusmods.com/cyberpunk2077/mods/40781)
+
 ![The Flatlined screen with the save preview next to Load Last Checkpoint](screenshots/after.png)
 
 The main menu already does this for **Continue**. The Flatlined screen loads the same save, but shows nothing. This mod puts the game's own preview there.
